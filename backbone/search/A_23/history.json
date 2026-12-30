@@ -1,0 +1,80 @@
+[
+  {
+    "step": 500,
+    "seconds": 25.543413940817118,
+    "gpu_s": 25.540336425781252,
+    "peak_bytes": 1545533952,
+    "first_interval_reserved": 4936695808,
+    "active_peak": 1545533952,
+    "val": {
+      "12": {
+        "nRMSE": 0.830866277217865,
+        "seconds": 2.686750378459692,
+        "paired": "b851ceb60d96866e430c05a2fc008f87f64b2ac2dc938eb08ccaaea074308370"
+      },
+      "40": {
+        "nRMSE": 0.8244622945785522,
+        "seconds": 2.6641692370176315,
+        "paired": "803b7d8d2f6e2b0ee566fb50b9202d44c03e4814b71a12a92c9ac4f120fb8d0a"
+      },
+      "122": {
+        "nRMSE": 0.8036381602287292,
+        "seconds": 2.6634313352406025,
+        "paired": "577df6bfe7ffa6bebef289c190fc96ac0697b1c6300f37c9aa6a0e695d724469"
+      }
+    },
+    "nRMSE": 0.8196555773417155
+  },
+  {
+    "step": 1500,
+    "seconds": 76.55052717402577,
+    "gpu_s": 76.5417216796875,
+    "peak_bytes": 1554053632,
+    "first_interval_reserved": 4936695808,
+    "active_peak": 1554053632,
+    "val": {
+      "12": {
+        "nRMSE": 0.8167296648025513,
+        "seconds": 2.66499001160264,
+        "paired": "b851ceb60d96866e430c05a2fc008f87f64b2ac2dc938eb08ccaaea074308370"
+      },
+      "40": {
+        "nRMSE": 0.8201655149459839,
+        "seconds": 2.6655329167842865,
+        "paired": "803b7d8d2f6e2b0ee566fb50b9202d44c03e4814b71a12a92c9ac4f120fb8d0a"
+      },
+      "122": {
+        "nRMSE": 0.7989999651908875,
+        "seconds": 2.6628030464053154,
+        "paired": "577df6bfe7ffa6bebef289c190fc96ac0697b1c6300f37c9aa6a0e695d724469"
+      }
+    },
+    "nRMSE": 0.8119650483131409
+  },
+  {
+    "step": 3000,
+    "seconds": 153.05325937643647,
+    "gpu_s": 153.0393029785156,
+    "peak_bytes": 1554053632,
+    "first_interval_reserved": 4936695808,
+    "active_peak": 1554053632,
+    "val": {
+      "12": {
+        "nRMSE": 0.806232213973999,
+        "seconds": 2.6645609699189663,
+        "paired": "b851ceb60d96866e430c05a2fc008f87f64b2ac2dc938eb08ccaaea074308370"
+      },
+      "40": {
+        "nRMSE": 0.805573582649231,
+        "seconds": 2.6630763821303844,
+        "paired": "803b7d8d2f6e2b0ee566fb50b9202d44c03e4814b71a12a92c9ac4f120fb8d0a"
+      },
+      "122": {
+        "nRMSE": 0.7869985103607178,
+        "seconds": 2.6629413925111294,
+        "paired": "577df6bfe7ffa6bebef289c190fc96ac0697b1c6300f37c9aa6a0e695d724469"
+      }
+    },
+    "nRMSE": 0.7996014356613159
+  }
+]

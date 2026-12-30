@@ -1,0 +1,9 @@
+{
+  "split":[180,20,50], "batch":8, "precision":"bf16", "ema_cap":0.999,
+  "pilot":[100], "search":[500,1500,3000], "final":[500,1500,3000,5000,7500,10000],
+  "pilot_seed":11, "search_seed":21, "final_seeds":[42,43,44],
+  "selection":"Minimum final validation nRMSE averaged across three random densities, then lowest measured validation sampling time within 1% of minimum",
+  "tolerance":0.01, "reverse_steps":20, "sensors":[12,40,122],
+  "val_n":20,"val_ensemble":2, "test_n":100,"test_ensemble":4,"test_batch":25,
+  "test_layouts":["12","40","122","grid40"]
+}

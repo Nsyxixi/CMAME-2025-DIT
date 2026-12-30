@@ -1,0 +1,132 @@
+{
+  "group": "A",
+  "phase": "final",
+  "seed": 44,
+  "protocol": {
+    "split": [
+      180,
+      20,
+      50
+    ],
+    "batch": 8,
+    "precision": "bf16",
+    "ema_cap": 0.999,
+    "pilot": [
+      100
+    ],
+    "search": [
+      500,
+      1500,
+      3000
+    ],
+    "final": [
+      500,
+      1500,
+      3000,
+      5000,
+      7500,
+      10000
+    ],
+    "pilot_seed": 11,
+    "search_seed": 21,
+    "final_seeds": [
+      42,
+      43,
+      44
+    ],
+    "selection": "Minimum final validation nRMSE averaged across three random densities, then lowest measured validation sampling time within 1% of minimum",
+    "tolerance": 0.01,
+    "reverse_steps": 20,
+    "sensors": [
+      12,
+      40,
+      122
+    ],
+    "val_n": 20,
+    "val_ensemble": 2,
+    "test_n": 100,
+    "test_ensemble": 4,
+    "test_batch": 25,
+    "test_layouts": [
+      "12",
+      "40",
+      "122",
+      "grid40"
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.5.1+cu124",
+  "device": "5",
+  "architecture": {
+    "depths": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "widths": [
+      128,
+      256,
+      256,
+      256,
+      256,
+      256,
+      128
+    ],
+    "params": 49931011,
+    "cross_tokens": [
+      1024,
+      1024,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      1024,
+      1024,
+      1024
+    ],
+    "GFLOPs": 75.309645824
+  },
+  "encoder": 7130496,
+  "common": "97bf230d98129150dd0dca4f62234f8fcd1ff8dff247247b485af4afbcf08bf6",
+  "initial": "52e95e7113784fb20c1d4fd672bfa67ad9ec34d1c9cc6cb0c6f245761862176a",
+  "mean": [
+    -6.880830410548137e-23,
+    -3.4354652608659877e-22,
+    1.002172827720642
+  ],
+  "std": [
+    0.008499174378812313,
+    0.008499174378812313,
+    0.011949592269957066
+  ],
+  "val_ids": [
+    9007,
+    9074,
+    9141,
+    9158,
+    9225,
+    9292,
+    9309,
+    9376,
+    9443,
+    9460,
+    9527,
+    9594,
+    9611,
+    9678,
+    9745,
+    9762,
+    9829,
+    9896,
+    9913,
+    9980
+  ],
+  "order": "87ccd02d35f58c5f54bd39768dfe22f458a1b639c893fbea1c90ea33457471fa",
+  "first": "2cc32a18dc7b72c42d061778eca99519f18c61a531c24be0b59f06f72d42a751"
+}

@@ -1,0 +1,13 @@
+diff --git a/utils/attn_utils.py b/utils/attn_utils.py
+index 72277d5..e1b3af0 100644
+--- a/utils/attn_utils.py
++++ b/utils/attn_utils.py
+@@ -108,7 +108,7 @@ class FieldsEmbeddings(nn.Module):
+         batch_size = pixel_values.shape[0]
+         target_dtype = self.patch_embedding.proj.weight.dtype
+         patch_embeds = self.patch_embedding(pixel_values[:,:-1].to(dtype=target_dtype))  # shape = [*, num_patches, embed_dim]
+-        sensing_array_patch_embeds = self.sensing_array_patch_embedding(pixel_values[:,[-1]].to(dtype=target_dtype))
++        sensing_array_patch_embeds = self.sensing_array_patch_embedding(pixel_values[:,-1:].to(dtype=target_dtype))
+         scale, shift = torch.chunk(sensing_array_patch_embeds, 2, dim=-1)
+         patch_embeds = patch_embeds * (1 + scale) + shift
+ 

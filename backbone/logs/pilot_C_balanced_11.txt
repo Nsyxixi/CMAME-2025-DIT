@@ -1,0 +1,4 @@
+warmup ok C_balanced 51226416 7130496 1.0263097286224365
+C_balanced 50 loss 0.93748057 s 1.12
+C_balanced 100 loss 0.8931585 s 2.1
+validation 100 0.9006458520889282

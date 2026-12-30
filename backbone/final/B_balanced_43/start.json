@@ -1,0 +1,120 @@
+{
+  "group": "B_balanced",
+  "phase": "final",
+  "seed": 43,
+  "protocol": {
+    "split": [
+      180,
+      20,
+      50
+    ],
+    "batch": 8,
+    "precision": "bf16",
+    "ema_cap": 0.999,
+    "pilot": [
+      100
+    ],
+    "search": [
+      500,
+      1500,
+      3000
+    ],
+    "final": [
+      500,
+      1500,
+      3000,
+      5000,
+      7500,
+      10000
+    ],
+    "pilot_seed": 11,
+    "search_seed": 21,
+    "final_seeds": [
+      42,
+      43,
+      44
+    ],
+    "selection": "Minimum final validation nRMSE averaged across three random densities, then lowest measured validation sampling time within 1% of minimum",
+    "tolerance": 0.01,
+    "reverse_steps": 20,
+    "sensors": [
+      12,
+      40,
+      122
+    ],
+    "val_n": 20,
+    "val_ensemble": 2,
+    "test_n": 100,
+    "test_ensemble": 4,
+    "test_batch": 25,
+    "test_layouts": [
+      "12",
+      "40",
+      "122",
+      "grid40"
+    ]
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.5.1+cu124",
+  "device": "3",
+  "architecture": {
+    "depths": [
+      17
+    ],
+    "widths": [
+      320
+    ],
+    "params": 50124208,
+    "cross_tokens": [
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256,
+      256
+    ],
+    "GFLOPs": 19.6739072
+  },
+  "encoder": 7130496,
+  "common": "ce02a5d3198abfac0e5117af27504368669e05aface8834e2804825e8ee43de2",
+  "initial": "77817e7652be43974e219c4471aa8e0d5115d184c7f97128fbf8f9191464a18c",
+  "mean": [
+    -6.880830410548137e-23,
+    -3.4354652608659877e-22,
+    1.002172827720642
+  ],
+  "std": [
+    0.008499174378812313,
+    0.008499174378812313,
+    0.011949592269957066
+  ],
+  "val_ids": [
+    9007,
+    9074,
+    9141,
+    9158,
+    9225,
+    9292,
+    9309,
+    9376,
+    9443,
+    9460,
+    9527,
+    9594,
+    9611,
+    9678,
+    9745,
+    9762,
+    9829,
+    9896,
+    9913,
+    9980
+  ],
+  "order": "f1c009116360b0e08dc44f78a1201daa1102850e002e327d30429d65f555348a",
+  "first": "1c7f3667bb96559bd1713a3d1a218a87aefe9ec6b2f74d8085179eb9c1114513"
+}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "./backbone/run.py", line 177, in <module>
+    train(phase,name,int(seed))
+  File "./backbone/run.py", line 122, in train
+    print('warmup ok',group,spec['params'],meta['encoder'],warm.item(),flush=True)
+KeyError: 'total'

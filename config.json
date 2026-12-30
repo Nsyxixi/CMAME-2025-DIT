@@ -1,0 +1,8 @@
+{
+  "data": "data/regenerated.npy",
+  "official": "official/configs/shallow_water_xattn_config.yaml",
+  "steps": 10000, "save_every": 500, "batch": 8, "seed": 42,
+  "precision": "bf16", "ema_cap": 0.999,
+  "eval_n": 200, "eval_batch": 25, "ensemble": 4,
+  "ratios": [0.003,0.01,0.03], "reverse_steps": 20, "noise": [0,0.05]
+}

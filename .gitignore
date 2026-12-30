@@ -1,0 +1,11 @@
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+*.pt
+*.npy
+backbone/test/*/*.npz
+assets/
+repeat_backbone/
+shallow_water.py
+.env

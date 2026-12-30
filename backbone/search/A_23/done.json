@@ -1,0 +1,26 @@
+{
+  "step": 3000,
+  "seconds": 153.05325937643647,
+  "gpu_s": 153.0393029785156,
+  "peak_bytes": 1554053632,
+  "first_interval_reserved": 4936695808,
+  "active_peak": 1554053632,
+  "val": {
+    "12": {
+      "nRMSE": 0.806232213973999,
+      "seconds": 2.6645609699189663,
+      "paired": "b851ceb60d96866e430c05a2fc008f87f64b2ac2dc938eb08ccaaea074308370"
+    },
+    "40": {
+      "nRMSE": 0.805573582649231,
+      "seconds": 2.6630763821303844,
+      "paired": "803b7d8d2f6e2b0ee566fb50b9202d44c03e4814b71a12a92c9ac4f120fb8d0a"
+    },
+    "122": {
+      "nRMSE": 0.7869985103607178,
+      "seconds": 2.6629413925111294,
+      "paired": "577df6bfe7ffa6bebef289c190fc96ac0697b1c6300f37c9aa6a0e695d724469"
+    }
+  },
+  "nRMSE": 0.7996014356613159
+}
